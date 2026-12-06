@@ -66,17 +66,17 @@ function main() {
   }
   console.log(`Descripciones repetidas: ${descripcionesRepetidas.length}`);
 
-  // 6. Precios múltiplos de 500
+  // 6. Precios múltiplos de 100 (regla de la calculadora de la app; antes 500)
   const preciosInvalidos = [];
   productos.forEach(p => {
     [p.precio_1, p.precio_2].forEach(precio => {
-      if (precio != null && precio % 500 !== 0) {
+      if (precio != null && precio % 100 !== 0) {
         preciosInvalidos.push(`${p.codigo}: ${precio}`);
       }
     });
   });
-  if (preciosInvalidos.length > 0) fallar(`Precios no múltiplos de 500: ${preciosInvalidos.join(", ")}`);
-  console.log(`Precios no múltiplos de 500: ${preciosInvalidos.length}`);
+  if (preciosInvalidos.length > 0) fallar(`Precios no múltiplos de 100: ${preciosInvalidos.join(", ")}`);
+  console.log(`Precios no múltiplos de 100: ${preciosInvalidos.length}`);
 
   // 7. Todas las fotos referenciadas existen en disco
   const fotosReferenciadas = [];
