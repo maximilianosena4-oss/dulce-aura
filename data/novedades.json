@@ -2,6 +2,14 @@
   "_comentario": "Placas de campaña de la sección Novedades. IMPORTANTE: el precio está incrustado dentro de cada imagen — si cambia un precio, hay que regenerar la placa, no alcanza con editar este archivo. Para agregar o quitar una placa, editá esta lista y poné/sacá el archivo de assets/novedades/. 'ancho'/'alto' (C7.4) son las dimensiones reales del .jpg de fallback en assets/novedades/ — el JS los usa como width/height del <img> para reservar el espacio exacto y evitar layout shift, ya que estas placas se muestran a altura fija por CSS pero ancho automático (varía por placa). Si se reemplaza el archivo de una placa, hay que regenerar estos dos valores.",
   "placas": [
     {
+      "id": "ia-1211-0100-minifalda-negra-con-estrellas",
+      "imagen": "ia-1211-0100-minifalda-negra-con-estrellas.jpg",
+      "alt": "Minifalda negra con estrellas",
+      "mensaje_wa": "¡Hola! Vi Minifalda negra con estrellas en la web y quiero consultar disponibilidad en talle y color.",
+      "ancho": 1080,
+      "alto": 1350
+    },
+    {
       "id": "gorras-new-drop-colores",
       "imagen": "gorras-new-drop-colores.jpg",
       "alt": "Gorras planas en doce colores, visera curva con cierre regulable",
