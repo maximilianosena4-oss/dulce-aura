@@ -2,7 +2,7 @@
  "meta": {
   "temporada": "Verano 2026/27",
   "generado": "2026-09-05",
-  "total_productos": 81,
+  "total_productos": 82,
   "fuente": "Catalogo PDF v08 verificado",
   "regla_precio": "markup x1.85 minimo, redondeo $500 arriba"
  },
@@ -65,7 +65,7 @@
   {
    "id": "Short",
    "label": "Shorts",
-   "cantidad": 5
+   "cantidad": 6
   },
   {
    "id": "Vestido",
@@ -6214,6 +6214,31 @@
     "ART.1128",
     "ART.570"
    ]
+  },
+  {
+   "codigo": "IA-1211-0100",
+   "slug": "ia12110100",
+   "nombre": "Minifalda negra con estrellas",
+   "categoria": "Short",
+   "categoria_label": "Shorts",
+   "precio_1": 28000,
+   "precio_2": null,
+   "etiqueta_1": "PRECIO",
+   "etiqueta_2": null,
+   "talles": [
+    "Unico"
+   ],
+   "talles_grilla": null,
+   "colores": [],
+   "sin_planilla_colores": true,
+   "fotos": [
+    "ia-1211-0100-minifalda-negra-con-estrellas-01.jpg"
+   ],
+   "titulo_venta": "Minifalda negra con estrellas",
+   "descripcion": "Minifalda negra con estrellas. Talles: Único.",
+   "promo": false,
+   "consultar": false,
+   "relacionados": []
   }
  ]
 }
